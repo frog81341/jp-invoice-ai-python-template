@@ -2,16 +2,17 @@
 
 YouTube実演動画で検証した、**外部送信ゼロのローカルAI（項目抽出）＋Python（検算・ガードレール・Excel集計）**の再現テンプレート6点セットです。
 
-## ダウンロード（Release v1.0.0）
-- **Release ページ**: https://github.com/frog81341/jp-invoice-ai-python-template/releases/tag/v1.0.0
-- **ZIP 直接ダウンロード**: `pilot_ep01_template_pack_audited.zip` (2.85 MB / 39ファイル)
-- **SHA-256**: `38c357c1ba59fd013dff0a73e8ff06eeaada45653e2a08242f59e2212c002a83`
+## ダウンロード（Release v1.0.1・監査済み最新版）
+- **Release ページ**: https://github.com/frog81341/jp-invoice-ai-python-template/releases/tag/v1.0.1
+- **ZIP 直接ダウンロード**: `pilot_ep01_template_pack_v1.0.1_audited.zip` (3.02 MB / 39ファイル)
+- **ZIP 直接ダウンロードURL**: https://github.com/frog81341/jp-invoice-ai-python-template/releases/download/v1.0.1/pilot_ep01_template_pack_v1.0.1_audited.zip
+- **SHA-256**: `095cc061a5ccd1ddedfba64539125f671074f0b0b318d7136f6d69b07cd6bbaa`
 
 ## 同梱内容（6点セット）
 1. 架空サンプル請求書PDF 30枚（テキストPDF 28枚＋画像OCR PDF 2枚、全件に架空サンプル表記あり）
 2. ローカルAI項目抽出＋Python検算・ガードレール集計スクリプト一式
 3. 自社設定サンプル（`my_company.json`）・依存パッケージ一覧（`requirements.txt`）
-4. 5タブ集計Excel台帳テンプレート＆手入力Beforeシート
+4. Excel台帳ひな形＆手入力Beforeシート（台帳ひな形2シート：請求書台帳_入力用・記入例_サンプル / 手入力Before 1シート：手入力_Before / スクリプト出力3シート：請求書一覧・例外キュー_要確認・監査ログ）
 5. 導入手順書PDF・検算チェックリストPDF
 6. `LICENSE.txt`（MITライセンス・無保証免責）
 
@@ -35,6 +36,27 @@ YouTube実演動画で検証した、**外部送信ゼロのローカルAI（項
 - **実務利用時の注意**: 実業務に適用する前に、必ずご自身の環境および自社の経理・税務ルールに従って検算・確認を行ってください。
 - **推奨環境・外部送信ゼロの範囲**: RAM 16GB以上推奨（30枚検証時の実測ピーク 8.70GB）。初回セットアップ時のモデル・パッケージ取得時のみインターネット接続が必要ですが、請求書PDFの抽出・検算・Excel出力自体は完全ローカルで実行でき、請求書データの外部送信は発生しません。
 - **既知の限界**: 30枚検証（270項目）での正規化後正答率は 99.3%（268/270）であり、False-OK 1件（`inv_02`）および請求書番号なし書類（`inv_22`）における重複検知の限界が確認されています。必ず最終的な目視検算と併用してください。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
