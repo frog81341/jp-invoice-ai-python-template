@@ -9,7 +9,7 @@ YouTube実演動画で検証した、**外部送信ゼロのローカルAI（項
 - **SHA-256**: `095cc061a5ccd1ddedfba64539125f671074f0b0b318d7136f6d69b07cd6bbaa`
 
 ## 配布ページ・解説動画
-- 無料テンプレート配布ページ（ログイン不要・¥0）: https://jp-invoice-ai-template.pages.dev/?src=github
+- 無料テンプレート配布ページ（ログイン不要・¥0）: https://jp-invoice-ai-template.pages.dev/from/gh-readme/
 - 解説動画（AI検算設計）: https://www.youtube.com/watch?v=tvbAA0i7zSY
 
 ## 次に検証しているテーマ（開発中・未配布）
